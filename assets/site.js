@@ -41,6 +41,7 @@
         .then(function () {
           form.style.display = 'none';
           if (success) success.style.display = 'block';
+          if (window.gtag) { var et = form.querySelector('[name=event_type]'); var hh = form.querySelector('[name=heard_about_us]'); gtag('event', 'generate_lead', { event_type: et ? et.value : '', heard_about_us: hh ? hh.value : '', form_page: location.pathname }); }
         })
         .catch(function () {
           btn.disabled = false; btn.textContent = 'Send Enquiry →';
