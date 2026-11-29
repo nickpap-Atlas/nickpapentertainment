@@ -714,6 +714,15 @@
           <input type="number" id="guest_count" placeholder="e.g. 120" min="1">
         </div>
         <div class="form-group">
+          <label>Add live music? <span class="optional">(optional)</span></label>
+          <div id="live_music" style="display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:6px">
+            <label style="display:inline-flex;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:14px"><input type="checkbox" value="Saxophone"> Saxophone</label>
+            <label style="display:inline-flex;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:14px"><input type="checkbox" value="Percussion &amp; drums"> Percussion &amp; drums</label>
+            <label style="display:inline-flex;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:14px"><input type="checkbox" value="Bouzouki"> Bouzouki</label>
+            <label style="display:inline-flex;align-items:center;gap:8px;text-transform:none;letter-spacing:0;font-size:14px"><input type="checkbox" value="Violin"> Violin</label>
+          </div>
+        </div>
+        <div class="form-group">
           <label>How did you hear about us? <span class="required">*</span></label>
           <select id="referral_source">
             <option value="">Select...</option>
@@ -1495,6 +1504,7 @@ function submitForm() {
     venue_name:           getVal('venue_name'),
     venue_address:        getVal('venue_address'),
     guest_count:          getVal('guest_count'),
+    live_music:           [...document.querySelectorAll('#live_music input:checked')].map(i => i.value).join(', '),
     referral_source:      getVal('referral_source'),
     song_selections:      JSON.stringify({ ...songs, event_specific: eventSpecific }),
     spotify_playlist_url: getPlaylistUrl(),

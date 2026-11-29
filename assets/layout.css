@@ -182,3 +182,9 @@ footer .footer-links { gap: 28px; }
 .live-acts b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; color: var(--gold, #C4A052); margin-bottom: 4px; }
 .live-acts span { font-size: 14px; line-height: 1.6; color: var(--text-muted); font-weight: 300; }
 @media (max-width: 760px) { .live-acts { grid-template-columns: 1fr; } }
+
+/* Live music checkboxes in enquiry forms */
+.form-checks { border: 1px solid rgba(196,160,82,0.25); padding: 14px 16px 10px; margin: 0 0 22px; display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.form-checks legend { padding: 0 6px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold, #C4A052); }
+.form-checks label { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--text, #e8e4dc); cursor: pointer; }
+.form-checks input { accent-color: #C4A052; width: 16px; height: 16px; }

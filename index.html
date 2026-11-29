@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/base.css?v=2">
-<link rel="stylesheet" href="assets/layout.css?v=4">
+<link rel="stylesheet" href="assets/layout.css?v=5">
 <script>
   (function () {
     var map = {about:'about', greek:'greek', venues:'venues', services:'packages', sound:'about',
@@ -173,6 +173,13 @@
             <label for="fgtype">Type of Event</label>
           </div>
           <div class="form-field"><input type="text" name="venue" placeholder=" " id="fgvenue"><label for="fgvenue">Venue Name &amp; Suburb</label></div>
+          <fieldset class="form-checks">
+            <legend>Add live music? (optional)</legend>
+            <label><input type="checkbox" name="live_saxophone" value="Yes"> Saxophone</label>
+            <label><input type="checkbox" name="live_percussion_drums" value="Yes"> Percussion &amp; drums</label>
+            <label><input type="checkbox" name="live_bouzouki" value="Yes"> Bouzouki</label>
+            <label><input type="checkbox" name="live_violin" value="Yes"> Violin</label>
+          </fieldset>
           <div class="form-field">
             <select name="heard_about_us" id="fgsource">
               <option value="" disabled selected></option>
