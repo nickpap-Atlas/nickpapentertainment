@@ -175,3 +175,10 @@ footer .footer-links { gap: 28px; }
 .gallery .g-wide { grid-column: span 2; }
 .gallery .g-tall { grid-row: span 2; }
 @media (max-width: 760px) { .gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 160px; } }
+
+/* Live music */
+.live-acts { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 28px; margin: 26px 0 30px; }
+.live-acts div { border-top: 1px solid rgba(196,160,82,0.35); padding-top: 12px; }
+.live-acts b { display: block; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; color: var(--gold, #C4A052); margin-bottom: 4px; }
+.live-acts span { font-size: 14px; line-height: 1.6; color: var(--text-muted); font-weight: 300; }
+@media (max-width: 760px) { .live-acts { grid-template-columns: 1fr; } }
