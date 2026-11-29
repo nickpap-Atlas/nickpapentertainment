@@ -77,10 +77,12 @@
     border: 1px solid rgba(196,160,82,.25);
   }
 
-  .gallery { display: grid; grid-template-columns: 109fr 79fr; gap: 14px; align-items: start; margin-bottom: 44px; }
+  .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 44px; }
   .gallery img {
     width: 100%;
-    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center 55%;
     display: block;
     border: 1px solid rgba(196,160,82,.25);
   }
@@ -167,7 +169,7 @@
   </header>
 
   <section class="intro">
-    <img src="press-1.jpg?v=2" alt="Nick Pap performing at Highfield Caringbah">
+    <img src="press-1.jpg?v=3" alt="First dance, seen from the DJ booth">
     <div>
       <h2>Biography</h2>
       <p>Nick Pap has been DJing in Sydney for seventeen years, since he was eighteen. Four six-year
@@ -234,8 +236,10 @@
   </section>
 
   <section class="gallery">
-    <img src="press-2.jpg" alt="Nick Pap on the decks">
-    <img src="press-3.jpg" alt="Nick Pap playing an outdoor set">
+    <img src="press-2.jpg?v=3" alt="Packed dance floor under a floral installation">
+    <img src="press-3.jpg?v=3" alt="Guests dancing in a chandelier ballroom">
+    <img src="press-4.jpg?v=3" alt="Bridal entrance into a festoon-lit marquee">
+    <img src="press-5.jpg?v=3" alt="Live saxophonist playing over the DJ set">
   </section>
 
   <div class="rule"></div>
