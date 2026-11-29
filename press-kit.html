@@ -73,12 +73,20 @@
   .intro { display: grid; grid-template-columns: 300px 1fr; gap: 34px; align-items: start; margin-bottom: 44px; }
   .intro img {
     width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    object-position: center 18%;
     display: block;
     border: 1px solid rgba(196,160,82,.25);
   }
+
+  .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 44px; }
+  .gallery img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center 35%;
+    display: block;
+    border: 1px solid rgba(196,160,82,.25);
+  }
+  @media (max-width: 680px) { .gallery { grid-template-columns: 1fr; } .gallery img { height: 220px; } }
   @media (max-width: 680px) { .intro { grid-template-columns: 1fr; gap: 22px; } }
   @media print { .intro { grid-template-columns: 220px 1fr; } }
 
@@ -138,7 +146,7 @@
   </header>
 
   <section class="intro">
-    <img src="press-hero.jpg" alt="Nick Pap performing">
+    <img src="press-1.jpg" alt="Nick Pap performing at Highfield Caringbah">
     <div>
       <h2>Biography</h2>
       <p>Nick Pap has been DJing in Sydney for seventeen years, since he was eighteen. Four six-year
@@ -202,6 +210,11 @@
     <p>Greek favourites for the moments that call for them, then open format so the floor works for
     every generation. Family must-play songs are built into the night, and a Greek-speaking MC can
     be arranged on request.</p>
+  </section>
+
+  <section class="gallery">
+    <img src="press-2.jpg" alt="Nick Pap on the decks">
+    <img src="press-3.jpg" alt="Nick Pap playing an outdoor set">
   </section>
 
   <div class="rule"></div>
