@@ -125,6 +125,12 @@
     flex-wrap: wrap;
     gap: 10px;
   }
+
+  .roster { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px; }
+  .roster img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%;
+                display: block; border: 1px solid rgba(196,160,82,.25); margin-bottom: 14px; }
+  .roster p { font-size: 14px; }
+  @media (max-width: 680px) { .roster { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -213,8 +219,9 @@
     <h2>The roster</h2>
     <p>Nick plays, and where he can't, the slot is covered by a DJ he has worked alongside — briefed
     to the same standard, invoiced the same way, through Nick Pap Entertainment.</p>
-    <div class="cols" style="margin-top:18px">
+    <div class="roster">
       <div>
+        <img src="dj-xpa.jpg" alt="Martin Garibay, DJ XPA">
         <div class="block-label">Martin Garibay &middot; DJ XPA</div>
         <p style="font-size:14px">Open format — house, tech house, Latin, reggaeton, R&amp;B, remixes,
         80s to now. Four-year residency at Hotel Steyne Manly, plus Manly Pavilion, Maloneys, Kent
@@ -222,6 +229,7 @@
         corporate and boat parties.</p>
       </div>
       <div>
+        <img src="nikhil.jpg" alt="Nikhil at the decks">
         <div class="block-label">Nikhil</div>
         <p style="font-size:14px">Twelve years behind the decks — RnB, hip hop classics and EDM.
         Club work across 3 Wise Monkeys, Ivy and Cheers Club, plus formals and after-parties.</p>
