@@ -70,15 +70,17 @@
 
   .rule { height: 1px; background: rgba(196,160,82,.22); margin: 0 0 44px; }
 
-  .hero-shot { margin-bottom: 40px; }
-  .hero-shot img {
+  .intro { display: grid; grid-template-columns: 300px 1fr; gap: 34px; align-items: start; margin-bottom: 44px; }
+  .intro img {
     width: 100%;
-    height: 340px;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
-    object-position: center 28%;
+    object-position: center 18%;
     display: block;
     border: 1px solid rgba(196,160,82,.25);
   }
+  @media (max-width: 680px) { .intro { grid-template-columns: 1fr; gap: 22px; } }
+  @media print { .intro { grid-template-columns: 220px 1fr; } }
 
   /* facts */
   .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: rgba(196,160,82,.22); border: 1px solid rgba(196,160,82,.22); }
@@ -135,21 +137,20 @@
     <p class="strap">Sydney wedding, engagement and corporate DJ · Seventeen years reading the room</p>
   </header>
 
-  <section class="hero-shot">
-    <img src="press-hero.jpg" alt="Nick Pap performing" loading="lazy">
-  </section>
-
-  <section>
-    <h2>Biography</h2>
-    <p>Nick Pap has been DJing in Sydney for seventeen years, since he was eighteen. Four six-year
-    residencies and a long run through the city's pubs, clubs and hotels came before the first
-    wedding booking — and that experience is what a wedding gets.</p>
-    <p>From intimate ceremonies at boutique venues to receptions at Le Montage and Doltone House,
-    every set is built live rather than programmed in advance. No pre-set playlists, no autopilot.
-    The room is read as it fills, so a crowd that wants classic RnB at nine and funky house at
-    eleven gets both, without the join showing.</p>
-    <p>Nick Pap Entertainment trades under Pap Projects Pty Ltd and is fully insured for public
-    liability.</p>
+  <section class="intro">
+    <img src="press-hero.jpg" alt="Nick Pap performing">
+    <div>
+      <h2>Biography</h2>
+      <p>Nick Pap has been DJing in Sydney for seventeen years, since he was eighteen. Four six-year
+      residencies and a long run through the city's pubs, clubs and hotels came before the first
+      wedding booking — and that experience is what a wedding gets.</p>
+      <p>From intimate ceremonies at boutique venues to receptions at Le Montage and Doltone House,
+      every set is built live rather than programmed in advance. No pre-set playlists, no autopilot.
+      The room is read as it fills, so a crowd that wants classic RnB at nine and funky house at
+      eleven gets both, without the join showing.</p>
+      <p>Nick Pap Entertainment trades under Pap Projects Pty Ltd and is fully insured for public
+      liability.</p>
+    </div>
   </section>
 
   <section>
