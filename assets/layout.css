@@ -1,0 +1,170 @@
+/* ─── Shared layout for the multi-page site (loaded after base.css) ─── */
+
+a { color: inherit; }
+img { max-width: 100%; }
+
+/* Nav: five items, plus a menu button on small screens */
+nav { padding: 18px 40px; }
+nav.solid { background: rgba(11,19,36,0.96); border-bottom: 1px solid rgba(196,160,82,0.15); }
+.nav-links { gap: 36px; align-items: center; }
+.nav-links a[aria-current="page"] { color: var(--gold); }
+.nav-right { display: flex; align-items: center; gap: 18px; }
+.nav-toggle {
+  display: none; background: none; border: 1px solid rgba(255,255,255,0.25); color: #fff;
+  width: 40px; height: 36px; cursor: pointer; font-size: 16px; line-height: 1;
+}
+@media (max-width: 1020px) {
+  nav { padding: 14px 20px; }
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
+  .nav-links {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 0; background: rgba(11,19,36,0.98);
+    border-bottom: 1px solid rgba(196,160,82,0.2);
+  }
+  .nav-links.open { display: flex; }
+  .nav-links li { border-top: 1px solid rgba(255,255,255,0.06); }
+  .nav-links a { display: block; padding: 18px 24px; font-size: 11px; }
+}
+
+/* Heroes */
+.hero.hero-home { min-height: 92vh; }
+.hero-shade { position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(180deg, rgba(0,0,0,0.62) 0%, rgba(11,19,36,0.55) 50%, rgba(11,19,36,0.9) 100%); }
+.page-hero {
+  position: relative; min-height: 64vh; display: flex; align-items: flex-end;
+  padding: 140px 24px 72px; overflow: hidden;
+}
+.page-hero .hero-bg { background-position: center 40%; }
+.page-hero-inner { position: relative; z-index: 2; max-width: 1000px; width: 100%; margin: 0 auto; }
+.page-hero h1 {
+  font-family: 'Cormorant Garamond', serif; font-weight: 300; line-height: 1.05;
+  font-size: clamp(40px, 7vw, 76px); margin: 10px 0 18px;
+}
+.page-hero h1 em { font-style: italic; color: var(--gold-light); }
+.page-hero .lede { max-width: 620px; font-size: 15px; font-weight: 300; line-height: 1.8; color: rgba(255,255,255,0.82); margin-bottom: 32px; }
+.page-hero .hero-cta-group { justify-content: flex-start; opacity: 1; animation: none; }
+.page-hero.short { min-height: 46vh; }
+
+/* Body copy */
+.prose p { font-size: 14px; font-weight: 300; line-height: 1.9; color: rgba(255,255,255,0.78); margin-bottom: 18px; max-width: 680px; }
+.prose p.small { font-size: 12.5px; color: var(--text-muted); }
+.prose a:not([class]), .text-link { color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(196,160,82,0.4); }
+.prose a:not([class]):hover, .text-link:hover { color: var(--gold-light); }
+.alt { background: var(--dark2); }
+.divider { border-top: 1px solid rgba(196,160,82,0.15); }
+.center { text-align: center; }
+.center .prose p, .prose.center p { margin-left: auto; margin-right: auto; }
+.cta-row { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+.center .cta-row { justify-content: center; }
+
+/* Three doors on the homepage */
+.doors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 48px; }
+@media (max-width: 860px) { .doors { grid-template-columns: 1fr; } }
+.door {
+  position: relative; display: block; text-decoration: none; background: var(--dark3);
+  overflow: hidden; min-height: 420px;
+}
+.door img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+.door::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,19,36,0.05) 30%, rgba(11,19,36,0.92) 100%); }
+.door:hover img { transform: scale(1.04); }
+.door-body { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 32px 30px; }
+.door-title { font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 300; color: #fff; margin-bottom: 8px; }
+.door-desc { font-size: 12.5px; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.8); margin-bottom: 16px; max-width: 320px; }
+.door-go { font-size: 9px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); }
+@media (max-width: 860px) { .door { min-height: 300px; } }
+
+/* Proof strip */
+.proof { background: var(--dark2); border-top: 1px solid rgba(196,160,82,0.2); border-bottom: 1px solid rgba(196,160,82,0.2); padding: 36px 24px; }
+.proof-inner { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; text-align: center; }
+@media (max-width: 700px) { .proof-inner { grid-template-columns: 1fr; } }
+.proof-venues { text-align: center; margin-top: 22px; font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); line-height: 2; }
+
+/* Single quote */
+.quote-big { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300;
+  font-size: clamp(22px, 3.4vw, 32px); line-height: 1.5; color: var(--cream); max-width: 760px; margin: 0 auto 20px; }
+.quote-who { font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); }
+.quote { border-left: 2px solid var(--gold); padding: 4px 0 4px 22px; margin: 0 0 28px; max-width: 720px; }
+.quote p { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 20px; line-height: 1.55; color: var(--cream); margin-bottom: 10px; }
+.quote .who { font-size: 9.5px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); }
+
+/* Two-column split */
+.split { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 64px; align-items: center; }
+.split.reverse { grid-template-columns: 0.9fr 1.1fr; }
+@media (max-width: 760px) { .split, .split.reverse { grid-template-columns: 1fr; gap: 36px; } }
+.split img.photo { width: 100%; display: block; aspect-ratio: 4/5; object-fit: cover; }
+.split img.photo.wide { aspect-ratio: 4/3; }
+
+/* Clean lists */
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+@media (max-width: 700px) { .cols { grid-template-columns: 1fr; } }
+.clean { list-style: none; }
+.clean li { font-size: 13.5px; font-weight: 300; color: rgba(255,255,255,0.82); padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06); display: flex; gap: 14px; line-height: 1.6; }
+.clean li::before { content: ''; width: 18px; height: 1px; background: var(--gold); flex-shrink: 0; margin-top: 11px; }
+.block-label { font-size: 9px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin: 0 0 10px; }
+.groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin-top: 12px; }
+@media (max-width: 760px) { .groups { grid-template-columns: 1fr; gap: 24px; } }
+
+/* Venue strip */
+.venue-strip { margin: 28px auto 0; max-width: 860px; text-align: center; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 300; line-height: 1.8; color: #fff; }
+.venue-strip span { white-space: nowrap; }
+.venue-strip i { font-style: normal; color: var(--gold); padding: 0 14px; }
+
+/* Extras inside the packages section */
+.extras { max-width: 760px; margin: 48px auto 0; background: var(--dark3); border: 1px solid rgba(196,160,82,0.18); padding: 32px 36px; }
+.extras .cols { margin-top: 6px; }
+.extras p.small { font-size: 12px; color: var(--text-muted); font-weight: 300; margin-top: 16px; font-style: italic; }
+
+/* Roster */
+.roster { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2px; margin-top: 40px; }
+.dj-card { display: block; text-decoration: none; background: var(--dark3); transition: background 0.3s; }
+.dj-card:hover { background: #1D2B4D; }
+.dj-card img { width: 100%; aspect-ratio: 4/5; object-fit: cover; display: block; }
+.dj-card .dj-card-body { padding: 22px 22px 26px; }
+.dj-card .dj-name { font-family: 'Cormorant Garamond', serif; font-size: 25px; color: #fff; margin-bottom: 4px; }
+.dj-card .dj-role { font-size: 11.5px; font-weight: 300; color: var(--text-muted); line-height: 1.6; margin-bottom: 14px; }
+.tag { display: inline-block; font-size: 8.5px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold); border: 1px solid rgba(196,160,82,0.35); padding: 6px 10px; margin: 0 6px 6px 0; }
+.dj-card .door-go { display: block; margin-top: 8px; }
+
+/* DJ profile page */
+.dj-hero { padding: 140px 24px 64px; }
+.dj-hero .split img.photo { aspect-ratio: 4/5; }
+.dj-hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(40px, 6vw, 64px); line-height: 1.05; margin: 10px 0 8px; }
+.dj-hero h1 em { font-style: italic; color: var(--gold-light); }
+.dj-hero .dj-role { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 26px; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin: 8px 0 0; }
+@media (max-width: 600px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+.facts div { background: var(--dark3); padding: 22px 16px; text-align: center; }
+.facts b { display: block; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 36px; color: var(--gold); line-height: 1; }
+.facts small { display: block; margin-top: 8px; font-size: 8.5px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--text-muted); }
+.back-link { display: inline-block; margin-bottom: 18px; font-size: 9.5px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); text-decoration: none; }
+.back-link:hover { color: var(--gold); }
+
+/* Contact block */
+.contact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 24px; }
+@media (max-width: 760px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
+.contact-grid a { font-size: 13.5px; font-weight: 300; color: #fff; text-decoration: none; }
+.contact-grid a:hover { color: var(--gold); }
+
+/* Footer */
+footer .footer-links { gap: 28px; }
+.footer-contact { font-size: 11px; font-weight: 300; color: var(--text-muted); margin-bottom: 26px; letter-spacing: 0.05em; }
+.footer-contact a { color: var(--text-muted); text-decoration: none; }
+.footer-contact a:hover { color: var(--gold); }
+
+/* Section spacing on smaller screens */
+@media (max-width: 700px) { section { padding: 72px 20px; } .page-hero { padding: 120px 20px 56px; } }
+
+/* Print (DJ press kits) */
+@media print {
+  nav, footer, .nav-toggle, .cta-row, .back-link { display: none !important; }
+  body { background: #fff; color: #111; }
+  .prose p, .clean li, .dj-role, .facts small { color: #222 !important; }
+  .facts div, .dj-card, .extras { background: #f4f1ea !important; }
+  section, .dj-hero { padding: 24px 0 !important; }
+}
+
+/* Keep select labels floated once a value is chosen */
+.form-field select.filled + label { top: 6px; font-size: 8px; color: var(--gold); }
+.form-field select.filled { color: #fff; }
