@@ -157,6 +157,15 @@
     .rv-slide:nth-child(n+5) { display: none; }
     .rv-nav { display: none; }
   }
+
+  /* dj bios */
+  .dj { display: grid; grid-template-columns: 230px 1fr; gap: 30px; align-items: start; margin-bottom: 36px; }
+  .dj img { width: 100%; display: block; border: 1px solid rgba(196,160,82,.25); }
+  .dj h3 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 24px; margin-bottom: 4px; }
+  .dj .role { font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+  .dj p { margin-bottom: 11px; }
+  @media (max-width: 680px) { .dj { grid-template-columns: 1fr; gap: 18px; } }
+  @media print { .dj { grid-template-columns: 180px 1fr; page-break-inside: avoid; } }
 </style>
 </head>
 <body>
@@ -171,16 +180,17 @@
   <section class="intro">
     <img src="press-1.jpg?v=3" alt="First dance, seen from the DJ booth">
     <div>
-      <h2>Biography</h2>
-      <p>Nick Pap has been DJing in Sydney for seventeen years, since he was eighteen. Four six-year
-      residencies and a long run through the city's pubs, clubs and hotels came before the first
-      wedding booking — and that experience is what a wedding gets.</p>
-      <p>From intimate ceremonies at boutique venues to receptions at Le Montage and Doltone House,
-      every set is built live rather than programmed in advance. No pre-set playlists, no autopilot.
-      The room is read as it fills, so a crowd that wants classic RnB at nine and funky house at
-      eleven gets both, without the join showing.</p>
-      <p>Nick Pap Entertainment trades under Pap Projects Pty Ltd and carries $30m public
-      liability cover. Certificate of currency on request.</p>
+      <h2>Nick Pap Entertainment</h2>
+      <p>A Sydney wedding and event DJ company built on seventeen years of room-reading — four
+      six-year residencies and a long run through the city's pubs, clubs and hotels before the
+      first wedding booking.</p>
+      <p>From intimate ceremonies at boutique venues to receptions at Le Montage, Doltone House,
+      Curzon Hall and Gunners Barracks, every set is built live rather than programmed in advance.
+      No pre-set playlists, no autopilot. The room is read as it fills, so a crowd that wants
+      classic RnB at nine and funky house at eleven gets both, without the join showing.</p>
+      <p>Live saxophone, live percussion and MC services are arranged as add-ons. Nick Pap
+      Entertainment trades under Pap Projects Pty Ltd and carries $30m public liability cover.
+      Certificate of currency on request.</p>
     </div>
   </section>
 
@@ -322,6 +332,37 @@
       <button class="rv-btn" id="rvPrev" aria-label="Previous review">&#8249;</button>
       <button class="rv-btn" id="rvNext" aria-label="Next review">&#8250;</button>
       <span class="rv-count" id="rvCount"></span>
+    </div>
+  </section>
+
+  <div class="rule"></div>
+
+  <section>
+    <h2>The DJs</h2>
+    <p style="margin-bottom:28px">Every Nick Pap Entertainment booking is played by a named DJ you
+    can read about before you book. Where a second DJ is rostered, their details are supplied with
+    your booking confirmation.</p>
+
+    <div class="dj">
+      <img src="dj-nickpap.jpg" alt="Nick Pap at the decks">
+      <div>
+        <h3>Nick Pap</h3>
+        <div class="role">Founder &middot; Open format &middot; 17 years</div>
+        <p>Started at eighteen and has been working Sydney rooms ever since — four six-year
+        residencies across Maloneys Hotel, Shark Hotel, Star Bar / Studio One and Bella Vista Hotel,
+        and currently playing Highfield Caringbah, Watsons Bay Hotel, Woolly Bay Hotel and Peakhurst
+        Hotel alongside the wedding calendar.</p>
+        <p>Open format by instinct rather than by genre — classic RnB, disco, funky and deep house,
+        commercial, and Greek and Mediterranean sets on request. Sets are built live off the room,
+        and longest run to date is eight hours.</p>
+        <p>Also available as MC. Pioneer equipment supplied, backup gear on site.</p>
+        <p style="font-size:12.5px">
+          <a href="https://www.mixcloud.com/djnickpap" target="_blank" rel="noopener">Mixcloud</a> &middot;
+          <a href="https://soundcloud.com/djnickpap" target="_blank" rel="noopener">SoundCloud</a> &middot;
+          <a href="https://www.youtube.com/@djnickpap" target="_blank" rel="noopener">YouTube</a> &middot;
+          <a href="https://www.instagram.com/djnickpap" target="_blank" rel="noopener">Instagram</a>
+        </p>
+      </div>
     </div>
   </section>
 
