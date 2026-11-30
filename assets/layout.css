@@ -188,3 +188,10 @@ footer .footer-links { gap: 28px; }
 .form-checks legend { padding: 0 6px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold, #C4A052); }
 .form-checks label { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--text, #e8e4dc); cursor: pointer; }
 .form-checks input { accent-color: #C4A052; width: 16px; height: 16px; }
+.live-more .live-acts { display: block; margin: 10px 0 16px; }
+.live-more .live-acts div { margin-bottom: 14px; }
+.live-more .live-acts b { display: block; font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 19px; color: var(--gold, #C4A052); }
+.live-more .live-acts span { font-size: 12px; font-weight: 300; color: var(--text-muted); line-height: 1.6; }
+.live-roster { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.live-roster .live-more { grid-column: span 2; }
+@media (max-width: 600px) { .live-roster .live-more { grid-column: auto; } }
