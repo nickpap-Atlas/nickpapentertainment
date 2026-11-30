@@ -1,7 +1,13 @@
 /* ── EDIT REVIEWS HERE ── Paste real Google reviews. Keep the format. */
 const REVIEWS = [
   {
-    text: "Nick is the best of the best when it comes to DJing! He brings life to the party and always does a phenomenal job! Highly recommend if you are looking for someone great to DJ your next event!",
+    text: "Really good Dj even for a Latin party completely in Spanish great job!",
+    author: "Anggi Garcia",
+    source: "google",
+    note: "Latin party"
+  },
+  {
+    text: "Nick is the best of the best when it comes to DJing and MCing! He brings life to the party and always does a phenomenal job! Nick MC'd my wedding, kept the night on track, and hyped our guests! Highly recommend if you are looking for someone great to Dj or MC your next event!",
     author: "Helena Bou",
     source: "google",
     note: "Wedding MC"
