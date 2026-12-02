@@ -1,7 +1,7 @@
 /* ─── Shared layout for the multi-page site (loaded after base.css) ─── */
 
 a { color: inherit; }
-img { max-width: 100%; }
+img { max-width: 100%; height: auto; }
 
 /* Nav: five items, plus a menu button on small screens */
 nav { padding: 18px 40px; }
@@ -40,6 +40,7 @@ nav.solid { background: rgba(11,19,36,0.96); border-bottom: 1px solid rgba(196,1
   font-family: 'Cormorant Garamond', serif; font-weight: 300; line-height: 1.05;
   font-size: clamp(40px, 7vw, 76px); margin: 10px 0 18px;
 }
+.page-hero h1 .h1-kicker { display: block; font-family: 'Montserrat', sans-serif; line-height: 1.6; }
 .page-hero h1 em { font-style: italic; color: var(--gold-light); }
 .page-hero .lede { max-width: 620px; font-size: 15px; font-weight: 300; line-height: 1.8; color: rgba(255,255,255,0.82); margin-bottom: 32px; }
 .page-hero .hero-cta-group { justify-content: flex-start; opacity: 1; animation: none; }
