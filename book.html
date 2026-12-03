@@ -1525,6 +1525,11 @@ function submitForm() {
 
   const clientName = getVal('client_name');
   const eventTypeLabel = eventTypeUnsure ? 'not sure yet' : selectedEventType;
+  // Printed QR codes (e.g. table flyers) add ?utm_source=…&utm_campaign=… to book.html
+  const utm = new URLSearchParams(window.location.search);
+  const utmSrc = utm.get('utm_source') || '', utmCamp = utm.get('utm_campaign') || '';
+  const nice = t => t.replace(/[-_]+/g, ' ').replace(/^./, c => c.toUpperCase());
+  const utmLabel = utmSrc ? nice(utmSrc) + (utmCamp ? ' – ' + utmCamp.replace(/[-_]+/g, ' ') : '') : '';
   const NS = 'Not sure yet';
   const dateVal = getVal('event_date');
   const dateFlexible = (document.getElementById('date_flexible') || {}).checked;
@@ -1543,7 +1548,10 @@ function submitForm() {
     venue_address:        getVal('venue_address'),
     guest_count:          getVal('guest_count') || NS,
     live_music:           [...document.querySelectorAll('#live_music input:checked')].map(i => i.value).join(', '),
-    referral_source:      getVal('referral_source'),
+    referral_source:      getVal('referral_source') || utmLabel,
+    utm_source:           utm.get('utm_source') || '',
+    utm_medium:           utm.get('utm_medium') || '',
+    utm_campaign:         utm.get('utm_campaign') || '',
     song_selections:      JSON.stringify({ ...songs, event_specific: eventSpecific }),
     spotify_playlist_url: getPlaylistUrl(),
     special_requests:     getSpecialRequests()
