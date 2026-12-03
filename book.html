@@ -1529,7 +1529,9 @@ function submitForm() {
   const utm = new URLSearchParams(window.location.search);
   const utmSrc = utm.get('utm_source') || '', utmCamp = utm.get('utm_campaign') || '';
   const nice = t => t.replace(/[-_]+/g, ' ').replace(/^./, c => c.toUpperCase());
-  const utmLabel = utmSrc ? nice(utmSrc) + (utmCamp ? ' – ' + utmCamp.replace(/[-_]+/g, ' ') : '') : '';
+  let utmLabel = utmSrc ? nice(utmSrc) + (utmCamp ? ' – ' + utmCamp.replace(/[-_]+/g, ' ') : '') : '';
+  // One table flyer for all events (utm_campaign=table); old wedding/venue proofs keep their label
+  if (utmSrc === 'table-flyer' && !['wedding', 'venue'].includes(utmCamp)) utmLabel = 'Table flyer';
   const NS = 'Not sure yet';
   const dateVal = getVal('event_date');
   const dateFlexible = (document.getElementById('date_flexible') || {}).checked;
