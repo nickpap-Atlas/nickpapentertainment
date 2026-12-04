@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/base.css?v=2">
-<link rel="stylesheet" href="assets/layout.css?v=9">
+<link rel="stylesheet" href="assets/layout.css?v=10">
 <script>
   (function () {
     var map = {about:'about', greek:'greek', venues:'venues', services:'packages', sound:'about',
@@ -53,6 +53,8 @@
 
 <section class="hero hero-home">
   <div class="hero-bg" style="background-image:url('site-3.jpg')"></div>
+  <video class="hero-video" id="hero-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+  <button class="hero-video-toggle" id="hero-video-toggle" type="button" aria-label="Pause background video" hidden>&#10074;&#10074;</button>
   <div class="hero-lines"></div>
   <div class="hero-shade"></div>
   <div class="hero-content">
@@ -108,6 +110,21 @@
   </div>
   <div class="proof-venues">Le Montage &nbsp;·&nbsp; Doltone House &nbsp;·&nbsp; Curzon Hall &nbsp;·&nbsp; Conca d'Oro &nbsp;·&nbsp; Gunners Barracks &nbsp;·&nbsp; Watsons Bay Hotel</div>
 </div>
+
+<!-- "Find us on" badges (Head Office 04/12/2026). Hidden until at least one profile is live.
+     To switch one on: put the live profile URL in its href, remove its hidden attribute, remove hidden from the section,
+     swap the text for the site's official badge if it provides one, and add the URL to sameAs in the JSON-LD.
+     Easy Weddings: Essential plan signed, profile not live yet. Bridebook: no listing yet. Wedded Wonderland: submitted 04/12, awaiting review. -->
+<section class="find-us" aria-label="Find us on" hidden>
+  <div class="section-inner center">
+    <p class="section-label">Find us on</p>
+    <div class="find-us-badges">
+      <a class="find-us-badge" href="#easy-weddings-url-pending" target="_blank" rel="noopener" hidden>Easy Weddings</a>
+      <a class="find-us-badge" href="#bridebook-url-pending" target="_blank" rel="noopener" hidden>Bridebook</a>
+      <a class="find-us-badge" href="#wedded-wonderland-url-pending" target="_blank" rel="noopener" hidden>Wedded Wonderland</a>
+    </div>
+  </div>
+</section>
 
 <section id="about">
   <div class="section-inner">
@@ -234,5 +251,27 @@
   <div class="footer-copy">© 2026 Pap Projects Pty Ltd trading as Nick Pap Entertainment · ABN 27 637 746 135</div>
 </footer>
 <script src="assets/site.js?v=4"></script>
+<script>
+/* Home hero loop (Helena & Michael, approved 04/12/2026). Desktop and tablet only; phones, data-saver and reduced-motion keep the still photo and never download the video. */
+(function () {
+  var v = document.getElementById('hero-video'), b = document.getElementById('hero-video-toggle');
+  if (!v) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var small = window.matchMedia('(max-width: 767px)').matches;
+  var save = navigator.connection && navigator.connection.saveData;
+  if (reduce || small || save) { v.remove(); b.remove(); return; }
+  v.poster = 'video/hero-loop-poster.jpg';
+  [['video/hero-loop.webm', 'video/webm'], ['video/hero-loop.mp4', 'video/mp4']].forEach(function (x) {
+    var src = document.createElement('source'); src.src = x[0]; src.type = x[1]; v.appendChild(src);
+  });
+  v.load();
+  var p = v.play(); if (p && p.catch) p.catch(function () {});
+  b.hidden = false;
+  b.addEventListener('click', function () {
+    if (v.paused) { v.play(); b.innerHTML = '&#10074;&#10074;'; b.setAttribute('aria-label', 'Pause background video'); }
+    else { v.pause(); b.innerHTML = '&#9654;'; b.setAttribute('aria-label', 'Play background video'); }
+  });
+})();
+</script>
 </body>
 </html>
