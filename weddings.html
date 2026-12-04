@@ -156,7 +156,14 @@
   <div class="section-inner">
     <p class="section-label">A recent wedding</p>
     <h2 class="section-title">A Greek wedding,<br><em>DJ + MC</em></h2>
-    <p class="section-intro" style="max-width:640px">Booked as DJ + MC: Nick on the mic for the entrances, speeches and running sheet, with the reception played from the Greek sets through to the confetti.</p>
+    <p class="section-intro" style="max-width:640px">Booked as DJ + MC: Nick on the mic for the entrances, speeches and running sheet, with the reception played from the Greek sets through to the confetti. One of 30+ weddings Nick has played.</p>
+    <div class="yt-facade" data-yt="bomBYw7bNHM">
+      <button type="button" class="yt-facade-btn" aria-label="Play video: Helena &amp; Michael&rsquo;s wedding highlight, 60 seconds">
+        <img src="video/hero-loop-poster.jpg" width="1600" height="900" alt="" loading="lazy">
+        <span class="yt-facade-play" aria-hidden="true"></span>
+        <span class="yt-facade-cap">Watch the highlight &middot; 60 s</span>
+      </button>
+    </div>
     <div class="short-embed"><iframe src="https://www.youtube-nocookie.com/embed/TAvrUs1eRP4" title="Nick Pap as wedding MC at a Greek wedding in Sydney" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
     <div class="gallery">
       <img width="1400" height="933" class="g-wide" src="img/wedding-hm/entrance.jpg" alt="Bride and groom entering the reception to a standing room" loading="lazy">
@@ -368,5 +375,18 @@
 </footer>
 <script src="assets/site.js?v=4"></script>
 <script src="assets/reviews.js?v=4"></script>
+<script>
+/* Click-to-play YouTube: nothing loads from YouTube until the visitor clicks. */
+document.querySelectorAll('.yt-facade').forEach(function (box) {
+  box.querySelector('button').addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.yt + '?autoplay=1&rel=0';
+    f.title = "Helena & Michael's wedding highlight, Sydney wedding DJ and MC Nick Pap";
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    box.innerHTML = ''; box.appendChild(f);
+  });
+});
+</script>
 </body>
 </html>

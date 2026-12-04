@@ -212,3 +212,11 @@ footer .footer-links { gap: 28px; }
 .proof-venues-more { color: var(--gold); text-decoration: none; white-space: nowrap; display: inline-block; padding: 6px 0; }
 .proof-venues-more:hover { text-decoration: underline; }
 .proof-venues span { white-space: nowrap; }
+.yt-facade { width: 100%; max-width: 860px; aspect-ratio: 16/9; margin: 28px 0 20px; background: #000; }
+.yt-facade iframe { width: 100%; height: 100%; border: 0; display: block; }
+.yt-facade-btn { position: relative; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; display: block; }
+.yt-facade-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.yt-facade-play { position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px; border-radius: 50%; background: rgba(17,28,51,0.75); border: 2px solid #C4A052; }
+.yt-facade-play::after { content: ''; position: absolute; left: 28px; top: 21px; border-style: solid; border-width: 15px 0 15px 24px; border-color: transparent transparent transparent #C4A052; }
+.yt-facade-btn:hover .yt-facade-play, .yt-facade-btn:focus-visible .yt-facade-play { background: rgba(17,28,51,0.95); }
+.yt-facade-cap { position: absolute; left: 16px; bottom: 14px; color: #fff; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; text-shadow: 0 1px 4px rgba(0,0,0,0.8); }
