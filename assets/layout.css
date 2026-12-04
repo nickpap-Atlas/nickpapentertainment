@@ -208,3 +208,4 @@ footer .footer-links { gap: 28px; }
 .find-us-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin-top: 12px; }
 .find-us-badge { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 22px; border: 1px solid rgba(196,160,82,0.55); border-radius: 4px; color: #fff; text-decoration: none; font-size: 14px; letter-spacing: 0.06em; }
 .find-us-badge:hover { border-color: #C4A052; color: #C4A052; }
+.proof-venues-label { text-align: center; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin: 24px 0 8px; }
