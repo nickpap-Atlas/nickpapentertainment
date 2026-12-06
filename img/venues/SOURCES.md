@@ -16,3 +16,4 @@ To pull one: in index.html and venues.html replace its `<li class="logo"><img ..
 | The Peakhurst Hotel | the-peakhurst.jpg | https://thepeakhurst.com.au/wp-content/uploads/2019/11/30338_New_Logo_Ver2_web.jpg |
 | Highfield Caringbah | highfield-caringbah.png | https://www.ferosgroup.com.au/wp-content/uploads/2023/04/Feros_Website_Venue-Logos-09.png |
 | The Prince | the-prince.png | https://www.ferosgroup.com.au/wp-content/uploads/2023/04/Feros_Website_Venue-Logos-04-1.png |
+| The Ivy | the-ivy.svg (served gzipped; stored unzipped) | https://assets.merivale.com/wp-content/uploads/2018/01/16185130/ivy.svg |
