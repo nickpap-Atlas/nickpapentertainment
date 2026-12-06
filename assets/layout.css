@@ -259,3 +259,4 @@ footer .footer-links { gap: 28px; }
 .wordmarks li.logo img.padded { max-height: 84px; margin: -24px 0; }
 /* JPG on a white square: crop to the lettering, invert and drop the black out */
 .wordmarks li.logo img.on-white { width: 170px; height: 34px; max-height: none; object-fit: cover; filter: grayscale(1) brightness(0.6) contrast(6) invert(1); mix-blend-mode: screen; opacity: 0.85; }
+.wordmarks li.logo img.ivy { width: 100px; height: 32px; max-height: none; }
