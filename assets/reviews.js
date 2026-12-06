@@ -19,6 +19,12 @@ const REVIEWS = [
     note: "Wedding in Thailand"
   },
   {
+    text: "Nick is the best of the best when it comes to DJing and MCing! He brings life to the party and always does a phenomenal job! Nick also MC'd our wedding, kept the night on track, and hyped our guests! Highly recommend if you are looking for someone great to Dj or MC your next event!",
+    author: "Helena &amp; Michael",
+    source: "bridebook",
+    note: "Married May 2026 &middot; Bridebook"
+  },
+  {
     text: "We cannot speak highly enough of our experience with Nick at our Christmas party last year. From start to finish, his service was absolutely top-notch. Nick quickly became our new favourite DJ, demonstrating an exceptional ability to accommodate our needs and preferences. He curated a fantastic playlist that kept our guests dancing all night long, and managed everything with remarkable ease and professionalism — truly no fuss whatsoever! We eagerly anticipate having him back for our next event!",
     author: "Serina Sperling",
     source: "testimonial",
@@ -145,7 +151,7 @@ const REVIEWS = [
     slide.innerHTML =
       '<div class="review-stars">★★★★★</div>' +
       '<p class="review-text">"' + r.text + '"</p>' +
-      '<div class="review-author">' + (r.source === 'google' ? verified : '') + '<span>' + r.author + (r.note ? ' &middot; ' + r.note : '') + (r.source !== 'google' ? ' &middot; Client testimonial' : '') + '</span></div>';
+      '<div class="review-author">' + (r.source === 'google' ? verified : '') + '<span>' + r.author + (r.note ? ' &middot; ' + r.note : '') + (r.source === 'testimonial' ? ' &middot; Client testimonial' : '') + '</span></div>';
     track.appendChild(slide);
   });
 
