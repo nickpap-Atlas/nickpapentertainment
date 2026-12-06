@@ -264,3 +264,12 @@ footer .footer-links { gap: 28px; }
 .footer-findus-label { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #C4A052; }
 .footer-findus a { display: inline-flex; align-items: center; min-height: 44px; color: rgba(255,255,255,0.85); text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: 20px; border-bottom: 1px solid transparent; }
 .footer-findus a:hover { color: #C4A052; border-bottom-color: #C4A052; }
+/* Credibility line under the hero buttons */
+.hero-trust { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 24px; margin-top: 28px; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.85); text-shadow: 0 1px 8px rgba(0,0,0,0.6); }
+.page-hero .hero-trust { justify-content: flex-start; }
+.hero-trust a { display: inline-flex; align-items: center; min-height: 32px; color: #fff; text-decoration: none; border-bottom: 1px solid rgba(196,160,82,0.5); }
+.hero-trust a:hover { color: #C4A052; }
+.hero-trust-stars { color: #C4A052; letter-spacing: 0.15em; margin-right: 6px; }
+.hero-trust-label { color: rgba(255,255,255,0.65); margin-right: 4px; }
+.hero-trust-dot { margin: 0 4px; color: #C4A052; }
+@media (max-width: 600px) { .hero-trust-dot { display: none; } .hero-trust-item { margin-right: 10px; } }
