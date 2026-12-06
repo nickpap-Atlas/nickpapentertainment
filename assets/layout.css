@@ -248,3 +248,10 @@ footer .footer-links { gap: 28px; }
 .faq-grid .fold > summary.faq-q { justify-content: space-between; font-size: 15px; letter-spacing: 0.02em; text-transform: none; margin: 0; }
 .faq-grid .fold { text-align: left; align-self: start; }
 .package-card .fold { margin-bottom: 18px; }
+
+/* Venue logos: files unaltered, shown small in one colour. Sources in img/venues/SOURCES.md */
+.wordmarks li.logo { display: flex; align-items: center; justify-content: center; min-height: 44px; }
+.wordmarks li.logo img { height: auto; width: auto; max-height: 20px; max-width: 190px; filter: brightness(0) invert(1); opacity: 0.8; }
+.wordmarks li.logo img.tall { max-height: 44px; }
+.carousel-track li.logo img { min-width: 80px; }
+
