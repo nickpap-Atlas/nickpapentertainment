@@ -260,3 +260,7 @@ footer .footer-links { gap: 28px; }
 /* JPG on a white square: crop to the lettering, invert and drop the black out */
 .wordmarks li.logo img.on-white { width: 170px; height: 34px; max-height: none; object-fit: cover; filter: grayscale(1) brightness(0.6) contrast(6) invert(1); mix-blend-mode: screen; opacity: 0.85; }
 .wordmarks li.logo img.ivy { width: 100px; height: 32px; max-height: none; }
+.footer-findus { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 22px; margin: 18px auto 4px; }
+.footer-findus-label { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #C4A052; }
+.footer-findus a { display: inline-flex; align-items: center; min-height: 44px; color: rgba(255,255,255,0.85); text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: 20px; border-bottom: 1px solid transparent; }
+.footer-findus a:hover { color: #C4A052; border-bottom-color: #C4A052; }
