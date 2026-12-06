@@ -55,3 +55,28 @@
     });
   });
 })();
+
+/* Click-to-play YouTube: nothing loads from YouTube until the visitor clicks. */
+document.querySelectorAll('.yt-facade').forEach(function (box) {
+  box.querySelector('button').addEventListener('click', function () {
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.yt + '?autoplay=1&rel=0';
+    f.title = box.dataset.title || 'Nick Pap Entertainment video';
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    box.innerHTML = ''; box.appendChild(f);
+  });
+});
+
+/* Venue carousel arrows */
+document.querySelectorAll('.carousel').forEach(function (c) {
+  var track = c.querySelector('.carousel-track');
+  c.querySelectorAll('.carousel-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var dir = Number(b.dataset.dir), max = track.scrollWidth - track.clientWidth;
+      if (dir > 0 && track.scrollLeft >= max - 2) track.scrollTo({ left: 0, behavior: 'smooth' });
+      else if (dir < 0 && track.scrollLeft <= 2) track.scrollTo({ left: max, behavior: 'smooth' });
+      else track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: 'smooth' });
+    });
+  });
+});
