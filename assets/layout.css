@@ -281,3 +281,5 @@ footer .footer-links { gap: 28px; }
 .related-title { font-family: 'Cormorant Garamond', serif; font-size: 22px; color: #C4A052; }
 .related-text { font-size: 14px; line-height: 1.6; color: rgba(255,255,255,0.78); }
 @media (max-width: 760px) { .related-grid { grid-template-columns: 1fr; } }
+
+.hero-trust-sep { margin: 0 8px; color: #C4A052; }
