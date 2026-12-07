@@ -174,7 +174,6 @@ const REVIEWS = [
     slides[cur].classList.remove('active');
     cur = (n + slides.length) % slides.length;
     slides[cur].classList.add('active');
-    if (counter) counter.textContent = (cur + 1) + ' / ' + slides.length;
     schedule();
   }
   function schedule() {
@@ -208,6 +207,5 @@ const REVIEWS = [
     if (e.key === 'ArrowLeft') { userControlled = true; go(cur - 1); }
   });
 
-  if (counter) counter.textContent = '1 / ' + slides.length;
   schedule();
 })();
