@@ -55,9 +55,6 @@
 
 <section class="hero hero-home">
   <div class="hero-bg" style="background-image:url('site-3.jpg')"></div>
-  <video class="hero-video" id="hero-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
-  <button class="hero-video-toggle" id="hero-video-toggle" type="button" aria-label="Pause background video" hidden>&#10074;&#10074;</button>
-  <p class="photo-credit photo-credit-hero" id="hero-video-credit" hidden>Footage from a wedding where Nick was the MC.</p>
   <div class="hero-lines"></div>
   <div class="hero-shade"></div>
   <div class="hero-content">
@@ -79,11 +76,10 @@
     <h2 class="section-title">Three kinds of night,<br><em>one standard</em></h2>
     <div class="doors" style="text-align:left">
       <a class="door" href="weddings.html">
-        <img width="1400" height="933" src="img/wedding-hm/entrance-2.jpg" alt="Bride and groom entering a full reception" loading="lazy" style="object-position:center 40%">
+        <img width="1080" height="1920" src="img/nick/watsons-bay-djing-2.jpg" alt="Nick Pap DJing at Watsons Bay Hotel" loading="lazy" style="object-position:center 42%">
         <div class="door-body">
           <div class="door-title">Weddings</div>
           <div class="door-desc">Ceremony to last song, mixed live. Greek and Mediterranean weddings a speciality. From $1,250.</div>
-          <div class="photo-credit">Photo from a wedding where Nick was the MC.</div>
           <span class="door-go">Weddings →</span>
         </div>
       </a>
@@ -280,29 +276,5 @@
   <div class="footer-copy">© 2026 Pap Projects Pty Ltd trading as Nick Pap Entertainment · ABN 27 637 746 135</div>
 </footer>
 <script src="assets/site.js?v=5"></script>
-<script>
-/* Home hero loop (Helena & Michael, approved 04/12/2026). Desktop and tablet only; phones, data-saver and reduced-motion keep the still photo and never download the video. */
-(function () {
-  var v = document.getElementById('hero-video'), b = document.getElementById('hero-video-toggle');
-  if (!v) return;
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var small = window.matchMedia('(max-width: 767px)').matches;
-  var save = navigator.connection && navigator.connection.saveData;
-  var c = document.getElementById('hero-video-credit');
-  if (reduce || small || save) { v.remove(); b.remove(); c.remove(); return; }
-  v.poster = 'video/hero-loop-poster.jpg';
-  [['video/hero-loop.webm', 'video/webm'], ['video/hero-loop.mp4', 'video/mp4']].forEach(function (x) {
-    var src = document.createElement('source'); src.src = x[0]; src.type = x[1]; v.appendChild(src);
-  });
-  v.load();
-  var p = v.play(); if (p && p.catch) p.catch(function () {});
-  b.hidden = false;
-  c.hidden = false;
-  b.addEventListener('click', function () {
-    if (v.paused) { v.play(); b.innerHTML = '&#10074;&#10074;'; b.setAttribute('aria-label', 'Pause background video'); }
-    else { v.pause(); b.innerHTML = '&#9654;'; b.setAttribute('aria-label', 'Play background video'); }
-  });
-})();
-</script>
 </body>
 </html>
