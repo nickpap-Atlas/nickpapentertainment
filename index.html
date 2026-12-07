@@ -25,7 +25,7 @@
 <link rel="preload" as="image" href="site-3.jpg" fetchpriority="high">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/base.css?v=2">
-<link rel="stylesheet" href="assets/layout.css?v=21">
+<link rel="stylesheet" href="assets/layout.css?v=23">
 <script>
   (function () {
     var map = {about:'about', greek:'greek', venues:'venues', services:'packages', sound:'about',
@@ -57,6 +57,7 @@
   <div class="hero-bg" style="background-image:url('site-3.jpg')"></div>
   <video class="hero-video" id="hero-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
   <button class="hero-video-toggle" id="hero-video-toggle" type="button" aria-label="Pause background video" hidden>&#10074;&#10074;</button>
+  <p class="photo-credit photo-credit-hero" id="hero-video-credit" hidden>Footage from a wedding where Nick was the MC.</p>
   <div class="hero-lines"></div>
   <div class="hero-shade"></div>
   <div class="hero-content">
@@ -82,6 +83,7 @@
         <div class="door-body">
           <div class="door-title">Weddings</div>
           <div class="door-desc">Ceremony to last song, mixed live. Greek and Mediterranean weddings a speciality. From $1,250.</div>
+          <div class="photo-credit">Photo from a wedding where Nick was the MC.</div>
           <span class="door-go">Weddings →</span>
         </div>
       </a>
@@ -286,7 +288,8 @@
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var small = window.matchMedia('(max-width: 767px)').matches;
   var save = navigator.connection && navigator.connection.saveData;
-  if (reduce || small || save) { v.remove(); b.remove(); return; }
+  var c = document.getElementById('hero-video-credit');
+  if (reduce || small || save) { v.remove(); b.remove(); c.remove(); return; }
   v.poster = 'video/hero-loop-poster.jpg';
   [['video/hero-loop.webm', 'video/webm'], ['video/hero-loop.mp4', 'video/mp4']].forEach(function (x) {
     var src = document.createElement('source'); src.src = x[0]; src.type = x[1]; v.appendChild(src);
@@ -294,6 +297,7 @@
   v.load();
   var p = v.play(); if (p && p.catch) p.catch(function () {});
   b.hidden = false;
+  c.hidden = false;
   b.addEventListener('click', function () {
     if (v.paused) { v.play(); b.innerHTML = '&#10074;&#10074;'; b.setAttribute('aria-label', 'Pause background video'); }
     else { v.pause(); b.innerHTML = '&#9654;'; b.setAttribute('aria-label', 'Play background video'); }
