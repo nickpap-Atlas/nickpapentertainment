@@ -273,3 +273,11 @@ footer .footer-links { gap: 28px; }
 .hero-trust-label { color: rgba(255,255,255,0.65); margin-right: 4px; }
 .hero-trust-dot { margin: 0 4px; color: #C4A052; }
 @media (max-width: 600px) { .hero-trust-dot { display: none; } .hero-trust-item { margin-right: 10px; } }
+/* Related strip at the foot of service pages */
+.related { padding: 56px 24px; }
+.related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 18px; text-align: left; }
+.related-card { display: flex; flex-direction: column; gap: 6px; padding: 22px; border: 1px solid rgba(196,160,82,0.4); border-radius: 4px; text-decoration: none; color: #fff; }
+.related-card:hover { border-color: #C4A052; }
+.related-title { font-family: 'Cormorant Garamond', serif; font-size: 22px; color: #C4A052; }
+.related-text { font-size: 14px; line-height: 1.6; color: rgba(255,255,255,0.78); }
+@media (max-width: 760px) { .related-grid { grid-template-columns: 1fr; } }
