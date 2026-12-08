@@ -287,3 +287,7 @@ footer .footer-links { gap: 28px; }
 .photo-credit { margin-top: 12px; font-size: 11px; letter-spacing: 0.06em; text-transform: none; color: rgba(255,255,255,0.65); }
 .photo-credit-hero { position: absolute; left: 20px; bottom: 20px; z-index: 3; margin: 0; }
 .photo-credit a { color: inherit; }
+.pack-row { margin: 32px 0; text-align: center; }
+.pack-row.left { margin: 0 0 32px; text-align: left; }
+.pack-btn { min-height: 48px; padding-top: 17px; padding-bottom: 17px; text-align: center; }
+@media (max-width: 700px) { .pack-btn { display: block; width: 100%; } }
