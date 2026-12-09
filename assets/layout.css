@@ -28,6 +28,8 @@ nav.solid { background: rgba(11,19,36,0.96); border-bottom: 1px solid rgba(196,1
 
 /* Heroes */
 .hero.hero-home { min-height: 92vh; }
+.hero-home .hero-bg { background-image: url('../img/nick/andres-watsons-home-wide.jpg'); background-position: center top; }
+@media (max-width: 767px) { .hero-home .hero-bg { background-image: url('../img/nick/andres-watsons-home-phone.jpg'); } }
 .hero-shade { position: absolute; inset: 0; z-index: 1;
   background: linear-gradient(180deg, rgba(0,0,0,0.62) 0%, rgba(11,19,36,0.55) 50%, rgba(11,19,36,0.9) 100%); }
 .page-hero {
