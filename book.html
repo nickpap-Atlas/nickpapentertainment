@@ -594,8 +594,11 @@
     from { opacity: 0; transform: translateY(8px); }
     to { opacity: 1; transform: translateY(0); }
   }
-  .site-link { display:inline-block; margin-top:14px; padding:11px 22px; border:1.5px solid var(--green); border-radius:999px; color:var(--green); font-size:15px; font-weight:600; text-decoration:none; }
-  .site-link:hover { background:var(--green); color:var(--card); }
+  .header-links { display:flex; justify-content:center; align-items:center; gap:10px; margin-top:14px; }
+  .site-link { display:inline-block; padding:11px 20px; white-space:nowrap; border:1.5px solid var(--green); border-radius:999px; color:var(--green); font-size:15px; font-weight:600; text-decoration:none; }
+  .social-icon { display:inline-flex; align-items:center; justify-content:center; flex:none; width:44px; height:44px; box-sizing:border-box; border:1.5px solid var(--green); border-radius:50%; color:var(--green); }
+  .social-icon svg { width:20px; height:20px; }
+  @media (hover:hover) { .site-link:hover, .social-icon:hover { background:var(--green); color:var(--card); } }
   .header-logo { display:block; width:min(300px, 72vw); aspect-ratio:4.6729; margin:0 auto; background:url('assets/lockup.png') no-repeat center/contain; }
 </style>
 </head>
@@ -604,7 +607,11 @@
 <div class="header">
   <div class="header-brand"><h1 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);margin:0">Book a Sydney wedding or event DJ — Nick Pap Entertainment</h1><span class="header-logo" aria-hidden="true"></span></div>
   <div class="header-sub">WEDDING &amp; EVENT DJ — SYDNEY</div>
-  <a class="site-link" href="/" target="_blank" rel="noopener">Visit our website →</a>
+  <div class="header-links">
+    <a class="site-link" href="/" target="_blank" rel="noopener">Visit our website →</a>
+    <a class="social-icon" href="https://www.instagram.com/djnickpap" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><path d="M17.5 6.5h.01"/></svg></a>
+    <a class="social-icon" href="https://www.facebook.com/NickPapEntertainment" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+  </div>
 </div>
 
 <div class="progress-bar" id="progress-bar">
